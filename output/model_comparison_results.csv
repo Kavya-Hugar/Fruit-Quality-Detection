@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1 Score
+Random Forest,95.43,95.44,95.43,95.43
+SVM,86.89,87.35,86.89,86.73
+Logistic Regression,80.02,80.09,80.02,79.67

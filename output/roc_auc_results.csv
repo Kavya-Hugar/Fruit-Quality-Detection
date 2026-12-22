@@ -1,0 +1,4 @@
+Model,AUC Score
+Random Forest,0.997
+SVM,0.9863
+Logistic Regression,0.965
